@@ -4,7 +4,7 @@ This repository contains the completed software design document prepared for
 The Gaming Room, along with a reflection on the design work and the decisions
 behind it.
 
-**Artifact:** [Gaming Room Software Design Document](./Gaming_Room_Software_Design_Document.pdf)
+**Artifact:** [Gaming Room Software Design Document](./CS_230_Project_Three_Software_Design_FINAL.pdf)
 
 ## Reflection
 
